@@ -1,0 +1,5 @@
+# SPEECH AI MASTERY
+## 48 WEEK PROGRESS
+## DEMOS
+## METRIC DASHBOARD (WER/Latency/MOS)
+## Incident Writeups 

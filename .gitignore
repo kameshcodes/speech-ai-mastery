@@ -1,0 +1,11 @@
+# Audio Files
+*.wav
+*.mp3
+
+# Model and Binary Files
+*.pt
+*.bin
+
+# Model Checkpoints
+checkpoints/
+**/checkpoints/
